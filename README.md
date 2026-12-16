@@ -4,7 +4,7 @@
 
 **Low-Latency Windows 10/11 Kernel Optimizer & `.LBAX` Playbook Engine**
 
-[![Release](https://shields.io)](https://github.com)
+[![Release](https://shields.io)]([https://github.com](https://github.com/r498862-del/GalacticManager/releases/tag/v1.2-Manager))
 [![Platform](https://shields.io)](https://github.com)
 [![Engine](https://shields.io)](https://github.com)
 [![Language](https://shields.io)](https://github.com)
